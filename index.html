@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How to Train Your Dragon – Feast Menu</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0b0f14;
+      --card: #141a22;
+      --accent: #e63946;
+      --gold: #f1c453;
+      --text: #eaeaf0;
+      --muted: #9aa4b2;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: radial-gradient(circle at top, #1b2330, var(--bg));
+      color: var(--text);
+      font-family: 'Cinzel', serif;
+      letter-spacing: 0.5px;
+      min-height: 100vh;
+    }
+
+    header {
+      padding: 4rem 1rem 3rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(2.2rem, 4vw, 3.5rem);
+      color: var(--gold);
+      letter-spacing: 2px;
+    }
+
+    header p {
+      margin-top: 0.75rem;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 2rem 1rem 4rem;
+      display: grid;
+      gap: 2rem;
+    }
+
+    .section {
+      background: linear-gradient(180deg, #18202b, var(--card));
+      border-radius: 1.25rem;
+      padding: 2rem;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    }
+
+    .section h2 {
+      font-family: 'Cinzel', serif;
+      color: var(--accent);
+      font-size: 1.8rem;
+      margin-bottom: 1.25rem;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      padding-bottom: 0.5rem;
+    }
+
+    .menu-item {
+      display: grid;
+      gap: 0.35rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .menu-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .menu-item h3 {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .menu-item span {
+      font-size: 0.95rem;
+      color: var(--muted);
+      font-family: 'Cinzel', serif;
+      letter-spacing: 1px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem 3rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .dragon-divider {
+      width: 80px;
+      height: 4px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      margin: 1.5rem auto;
+      border-radius: 999px;
+    }
+
+    @media (min-width: 768px) {
+      main {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .full {
+        grid-column: span 2;
+      }
+    }
+    
+    /* Decorative elements */
+    .embers {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .ember {
+      position: absolute;
+      bottom: -20px;
+      width: 6px;
+      height: 6px;
+      background: radial-gradient(circle, #ffb703, #e63946);
+      border-radius: 50%;
+      opacity: 0.8;
+      animation: rise 8s linear infinite;
+    }
+
+    @keyframes rise {
+      from {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+      }
+      to {
+        transform: translateY(-120vh) scale(0.3);
+        opacity: 0;
+      }
+    }
+
+    .runes {
+      font-family: 'Cinzel', serif;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: rgba(241,196,83,0.35);
+      font-size: 0.8rem;
+      margin-top: 0.5rem;
+    }
+
+    .glow {
+      text-shadow: 0 0 10px rgba(230,57,70,0.6), 0 0 25px rgba(230,57,70,0.4);
+    }
+
+    .dragon-icon {
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="embers">
+  <span class="ember" style="left:10%; animation-delay:0s"></span>
+  <span class="ember" style="left:25%; animation-delay:2s"></span>
+  <span class="ember" style="left:40%; animation-delay:4s"></span>
+  <span class="ember" style="left:60%; animation-delay:1s"></span>
+  <span class="ember" style="left:75%; animation-delay:3s"></span>
+  <span class="ember" style="left:90%; animation-delay:5s"></span>
+</div>
+
+<header>
+    <span class="dragon-icon">🐉</span>
+    <h1 class="glow">Dragon Feast</h1>
+    <div class="dragon-divider"></div>
+    <p>A How to Train Your Dragon–themed dinner</p>
+    <div class="runes">ᚦᛟᚱᛁᚾ ᚠᛖᚨᛋᛏ</div>
+  </header>
+
+  <main>
+    <section class="section">
+      <h2 class="glow">Appetizers</h2>
+      <div class="menu-item">
+        <h3 class="glow">Devilled Dragon Eggs</h3>
+        <span class="runes">Fire-touched starter</span>
+        <span>Classic devilled eggs with a fiery kick</span>
+      </div>
+      <div class="menu-item">
+        <h3 class="glow">Dragon Bone Marrow</h3>
+        <span class="runes">Forged in oil & flame</span>
+        <span>Crispy breaded sausage, golden and savory</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="glow">Main Course</h2>
+      <div class="menu-item">
+        <h3 class="glow">Dragon Meat Burgers</h3>
+        <span class="runes">Viking chief’s choice</span>
+        <span>Juicy burgers forged in Viking flames</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="glow">Dessert</h2>
+      <div class="menu-item">
+        <h3 class="glow">Muddy Dragon Scales</h3>
+        <span class="runes">Ash & ice contrast</span>
+        <span>Warm brownie served with cold ice cream</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="glow">Drink</h2>
+      <div class="menu-item">
+        <h3 class="glow">Dragon Blood</h3>
+        <span class="runes">Sweet · dark · dangerous</span>
+        <span>Strawberry cola mixed with blackcurrant</span>
+      </div>
+    </section>
+
+    <section class="section full">
+      <h2 class="glow">Skål!</h2>
+      <div class="menu-item">
+        <span>Feast like a Viking, ride like a dragon 🐉</span>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Dragon Feast Night — By Aiman
+  </footer>
+
+</body>
+</html>
